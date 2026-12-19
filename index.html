@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#211a16">
+  <meta name="description" content="Favorites Snack — coffee, comfort, and a little pause in your day.">
+  <title>Favorites Snack — Coffee & Comfort</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Favorites Snack home">
+      <span class="brand-mark" aria-hidden="true">f.</span>
+      <span class="brand-name">Favorites <i>Snack</i><small>COFFEE · BITES · GOOD COMPANY</small></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#menu">Menu</a><a href="#story">Our place</a><a href="#film">The café</a>
+      <a class="nav-visit" href="#visit">Come by <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-photo" role="img" aria-label="Warm, softly lit neighborhood café"></div>
+      <div class="hero-grain" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> A NEIGHBORHOOD CAFÉ · EST. 2024</p>
+        <h1 id="hero-title">Make room<br>for <em>something</em><br>good.</h1>
+        <p class="hero-description">Coffee pulled with care. Small bites made for sharing. A familiar seat waiting whenever you need a pause.</p>
+        <div class="hero-actions"><a class="button button-cream" href="#menu">Find your favorite <span>↓</span></a><a class="text-link" href="#story">A little about us <span>↗</span></a></div>
+      </div>
+      <div class="hero-side-note"><span>GOOD THINGS, MADE SLOWLY</span><span class="side-line"></span><span>01 / 03</span></div>
+      <div class="hero-bottom"><span>COFFEE FOR THE IN-BETWEEN MOMENTS</span><span>OPEN DAILY · 8 AM—10 PM</span></div>
+      <a class="hero-add" href="#menu">Add Product <span>↗</span></a>
+    </section>
+
+    <section class="intro-band" id="story">
+      <p class="eyebrow eyebrow-dark">A SOFTER KIND OF EVERYDAY</p>
+      <p class="intro-line">Somewhere between the first sip and the last bite, <em>the day feels lighter.</em></p>
+      <span class="intro-stamp">F<br>S</span>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="section-heading">
+        <div><p class="eyebrow eyebrow-dark">MADE HERE, FOR YOU</p><h2>Find your <em>favorite.</em></h2></div>
+        <p class="section-lede">The familiar ones, the new ones, and the one you’ll come back for tomorrow.</p>
+      </div>
+      <div class="menu-media-layout"><div class="menu-listing">
+      <div class="menu-tools">
+        <div class="menu-filters" role="group" aria-label="Filter menu">
+          <button class="filter-chip is-active" type="button" data-category="all">Everything <span>06</span></button>
+          <button class="filter-chip" type="button" data-category="coffee">Coffee <span>03</span></button>
+          <button class="filter-chip" type="button" data-category="bites">Small bites <span>03</span></button>
+        </div>
+        <label class="menu-search"><span aria-hidden="true">⌕</span><input id="menu-search" type="search" placeholder="Find something good" aria-label="Search the menu"></label>
+      </div>
+      <div class="menu-table-wrap">
+        <table class="menu-table">
+          <thead><tr><th scope="col">ON THE MENU</th><th scope="col">A LITTLE NOTE</th><th scope="col">KIND</th><th scope="col">PRICE</th><th scope="col"><span class="sr-only">Order</span></th></tr></thead>
+          <tbody id="menu-items">
+            <tr data-category="coffee" data-name="house latte"><td><span class="row-number">01</span><span class="item-name">House latte</span></td><td>Double espresso · silky milk</td><td><span class="category-label">COFFEE</span></td><td class="price">₱145</td><td><button class="add-button" type="button" aria-label="Add House latte to your order">＋</button></td></tr>
+            <tr data-category="coffee" data-name="brown sugar iced coffee"><td><span class="row-number">02</span><span class="item-name">Brown sugar iced coffee</span></td><td>Cold brew · muscovado · cream</td><td><span class="category-label">COFFEE</span></td><td class="price">₱165</td><td><button class="add-button" type="button" aria-label="Add Brown sugar iced coffee to your order">＋</button></td></tr>
+            <tr data-category="coffee" data-name="tablea mocha"><td><span class="row-number">03</span><span class="item-name">Tablea mocha</span></td><td>Local cacao · espresso · warm milk</td><td><span class="category-label">COFFEE</span></td><td class="price">₱175</td><td><button class="add-button" type="button" aria-label="Add Tablea mocha to your order">＋</button></td></tr>
+            <tr data-category="bites" data-name="butter croissant"><td><span class="row-number">04</span><span class="item-name">Butter croissant</span></td><td>Flaky layers · baked each morning</td><td><span class="category-label">SMALL BITE</span></td><td class="price">₱120</td><td><button class="add-button" type="button" aria-label="Add Butter croissant to your order">＋</button></td></tr>
+            <tr data-category="bites" data-name="cinnamon morning roll"><td><span class="row-number">05</span><span class="item-name">Cinnamon morning roll</span></td><td>Brown butter · cinnamon · soft icing</td><td><span class="category-label">SMALL BITE</span></td><td class="price">₱135</td><td><button class="add-button" type="button" aria-label="Add Cinnamon morning roll to your order">＋</button></td></tr>
+            <tr data-category="bites" data-name="mushroom melt toast"><td><span class="row-number">06</span><span class="item-name">Mushroom melt toast</span></td><td>Roasted mushrooms · herbs · sourdough</td><td><span class="category-label">SMALL BITE</span></td><td class="price">₱210</td><td><button class="add-button" type="button" aria-label="Add Mushroom melt toast to your order">＋</button></td></tr>
+          </tbody>
+        </table>
+        <p class="no-results" id="no-results" hidden>No favorites found. Try another search.</p>
+      </div>
+      <div class="menu-foot"><span>Freshly prepared · Please let us know about allergies.</span><a href="#visit">See you at the counter <span>↗</span></a></div>
+      </div>
+    <aside class="menu-film" id="film">
+      <div class="film-heading"><p class="eyebrow">A SMALL LOOK AROUND</p><h2>Take a seat.<br><em>Stay a while.</em></h2><p>There’s a corner for catching up, a table for getting things done, and always something warm coming out of the kitchen.</p></div>
+      <div class="film-card">
+        <div class="film-screen" id="film-screen">
+          <video id="cafe-video" src="assets/cafe-coffee-pour.mp4" poster="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1400&q=85" controls playsinline preload="metadata" aria-label="Sample café coffee-pour video"></video>
+        </div>
+        <div class="film-caption"><span><b>01</b> SAMPLE FILM · COFFEE POUR</span><label class="video-upload">Choose a video <span>＋</span><input type="file" id="video-file" accept="video/*" hidden></label></div>
+      </div>
+    </aside>
+      </div>
+    </section>
+
+
+
+    <section class="visit-section" id="visit">
+      <div><p class="eyebrow">PULL UP A CHAIR</p><h2>There’s always<br>room for <em>one more.</em></h2></div>
+      <div class="visit-details"><p>Come in for a quick coffee or let the afternoon find you here.</p><div class="visit-row"><span>FIND US</span><strong>Favorites Snack<br>Your café address goes here</strong></div><div class="visit-row"><span>HOURS</span><strong>Add your opening hours</strong></div><a class="button button-cream" href="https://maps.google.com/?q=your+cafe+address" target="_blank" rel="noreferrer">Get directions <span>↗</span></a></div>
+    </section>
+  </main>
+  <footer class="site-footer"><a class="brand" href="#top"><span class="brand-mark">f.</span><span class="brand-name">Favorites <i>Snack</i><small>COFFEE · BITES · GOOD COMPANY</small></span></a><span>Made with a little more care. © 2026</span><a href="#top">Back to the top ↑</a></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
